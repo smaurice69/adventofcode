@@ -13,3 +13,6 @@ def is_prime(n):
         i += 6
 
     return True
+
+def split_ints(text, separator=","):
+    return [int(value) for value in text.split(separator)]
